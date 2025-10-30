@@ -1,0 +1,174 @@
+/* Reset dan dasar umum */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff6fb;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #ff89b5;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+nav ul li {
+  margin: 5px 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+nav a:hover,
+nav a.active {
+  text-decoration: underline;
+}
+
+/* Layout utama */
+main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  justify-content: center;
+}
+
+/* Aside (Topik) */
+aside {
+  flex: 1 1 250px;
+  background: #ffe4f0;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+aside h2 {
+  color: #ff4f94;
+  margin-bottom: 10px;
+}
+
+aside ul {
+  list-style: none;
+  padding: 0;
+}
+
+aside ul li {
+  margin: 10px 0;
+}
+
+aside ul li a {
+  color: #d63384;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+aside ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Gambar profil (kalau ada di halaman lain) */
+aside img {
+  width: 100%;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.profil img {
+  width: 70%;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* Artikel */
+article {
+  flex: 3 1 500px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+article h2 {
+  color: #ff4f94;
+  margin-bottom: 10px;
+}
+
+/* Paragraf dalam artikel */
+article p {
+  margin-bottom: 10px;
+  text-align: justify;
+  line-height: 1.7;
+}
+
+/* Form (untuk halaman kontak) */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input,
+textarea,
+button {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #ff89b5;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ff5d9b;
+}
+
+/* Footer */
+footer {
+  background: #ff89b5;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+  nav ul {
+    flex-direction: column;
+  }
+  aside {
+    order: 2;
+  }
+  article {
+    order: 1;
+  }
+}
